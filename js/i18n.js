@@ -77,7 +77,13 @@ const EN={
 'Proyecto académico IoT · Universidad Peruana de Ciencias Aplicadas':'Academic IoT project · Universidad Peruana de Ciencias Aplicadas',
 'Volver arriba ↑':'Back to top ↑',
 'Esta versión mantiene CSS, JavaScript y logo dentro del mismo HTML. Las fotografías reales se cargan desde Wikimedia Commons y Unsplash; si una red bloquea recursos externos, el contenido y el layout siguen funcionando.':'This version keeps CSS, JavaScript and logo within the same HTML. Real photos are loaded from Wikimedia Commons and Unsplash; if a network blocks external resources, the content and layout keep working.',
-'Solicitud registrada para la demostración. En producción, este envío se conectaría al backend.':'Request recorded for the demo. In production, this submission would connect to the backend.'
+'Solicitud registrada para la demostración. En producción, este envío se conectaría al backend.':'Request recorded for the demo. In production, this submission would connect to the backend.',
+    'Mira AgroLeak en acción':'See AgroLeak in action',
+    'Sobre el producto':'About the product',
+    'Qué detecta AgroLeak, cómo decide y qué muestra en las aplicaciones.':'What AgroLeak detects, how it decides and what it shows in the apps.',
+    'Sobre el equipo':'About the team',
+    'Los estudiantes detrás del proyecto y su rol en cada producto.':'The students behind the project and their role in each product.',
+    'Términos y Condiciones':'Terms and Conditions'
 };
 const ATTRS=['alt','placeholder','aria-label'];
 const store=new WeakMap();
